@@ -1,166 +1,166 @@
 {
-  "updated_at": "2026-12-09T06:04:55Z",
+  "updated_at": "2026-12-09T22:04:46Z",
   "results": {
     "015760": {
       "name": "한국전력",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "-9371",
-      "orgn_ntby_tr_pbmn": "18045",
-      "prsn_ntby_tr_pbmn": "-8255"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "-4514",
+      "orgn_ntby_tr_pbmn": "5918",
+      "prsn_ntby_tr_pbmn": "-1443"
     },
     "052690": {
       "name": "한전기술",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "654",
-      "orgn_ntby_tr_pbmn": "-462",
-      "prsn_ntby_tr_pbmn": "-183"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "1273",
+      "orgn_ntby_tr_pbmn": "-1021",
+      "prsn_ntby_tr_pbmn": "-38"
     },
     "267260": {
       "name": "HD현대일렉트릭",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "-15763",
-      "orgn_ntby_tr_pbmn": "-6767",
-      "prsn_ntby_tr_pbmn": "22208"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "-25229",
+      "orgn_ntby_tr_pbmn": "3358",
+      "prsn_ntby_tr_pbmn": "21589"
     },
     "084370": {
       "name": "유진테크",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "-1353",
-      "orgn_ntby_tr_pbmn": "1501",
-      "prsn_ntby_tr_pbmn": "-138"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "203",
+      "orgn_ntby_tr_pbmn": "-818",
+      "prsn_ntby_tr_pbmn": "613"
     },
     "042700": {
       "name": "한미반도체",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "10789",
-      "orgn_ntby_tr_pbmn": "-12331",
-      "prsn_ntby_tr_pbmn": "1903"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "15502",
+      "orgn_ntby_tr_pbmn": "-6201",
+      "prsn_ntby_tr_pbmn": "-9274"
     },
     "067310": {
       "name": "하나마이크론",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "-459",
-      "orgn_ntby_tr_pbmn": "-439",
-      "prsn_ntby_tr_pbmn": "1356"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "-131",
+      "orgn_ntby_tr_pbmn": "-791",
+      "prsn_ntby_tr_pbmn": "916"
     },
     "095610": {
       "name": "테스",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "-361",
-      "orgn_ntby_tr_pbmn": "-3930",
-      "prsn_ntby_tr_pbmn": "4233"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "1167",
+      "orgn_ntby_tr_pbmn": "-607",
+      "prsn_ntby_tr_pbmn": "-559"
     },
     "356860": {
       "name": "티엘비",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "3301",
-      "orgn_ntby_tr_pbmn": "-1649",
-      "prsn_ntby_tr_pbmn": "-1640"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "-324",
+      "orgn_ntby_tr_pbmn": "1162",
+      "prsn_ntby_tr_pbmn": "-715"
     },
     "329180": {
       "name": "HD현대중공업",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "725",
-      "orgn_ntby_tr_pbmn": "-3403",
-      "prsn_ntby_tr_pbmn": "2641"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "1126",
+      "orgn_ntby_tr_pbmn": "-2734",
+      "prsn_ntby_tr_pbmn": "1034"
     },
     "010140": {
       "name": "삼성중공업",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "5484",
-      "orgn_ntby_tr_pbmn": "4570",
-      "prsn_ntby_tr_pbmn": "-10084"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "-2067",
+      "orgn_ntby_tr_pbmn": "-606",
+      "prsn_ntby_tr_pbmn": "2720"
     },
     "066570": {
       "name": "LG전자",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "-4479",
-      "orgn_ntby_tr_pbmn": "-62",
-      "prsn_ntby_tr_pbmn": "5368"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "-563",
+      "orgn_ntby_tr_pbmn": "-7856",
+      "prsn_ntby_tr_pbmn": "8546"
     },
     "011070": {
       "name": "LG이노텍",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "450",
-      "orgn_ntby_tr_pbmn": "-1901",
-      "prsn_ntby_tr_pbmn": "2013"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "1810",
+      "orgn_ntby_tr_pbmn": "-2585",
+      "prsn_ntby_tr_pbmn": "984"
     },
     "009150": {
       "name": "삼성전기",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "-67517",
-      "orgn_ntby_tr_pbmn": "-22048",
-      "prsn_ntby_tr_pbmn": "89515"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "20079",
+      "orgn_ntby_tr_pbmn": "-40035",
+      "prsn_ntby_tr_pbmn": "17508"
     },
     "006400": {
       "name": "삼성SDI",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "965",
-      "orgn_ntby_tr_pbmn": "47734",
-      "prsn_ntby_tr_pbmn": "-49008"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "-25696",
+      "orgn_ntby_tr_pbmn": "-2113",
+      "prsn_ntby_tr_pbmn": "26647"
     },
     "006360": {
       "name": "GS건설",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "-50",
-      "orgn_ntby_tr_pbmn": "23",
-      "prsn_ntby_tr_pbmn": "21"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "-696",
+      "orgn_ntby_tr_pbmn": "2578",
+      "prsn_ntby_tr_pbmn": "-1830"
     },
     "028260": {
       "name": "삼성물산",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "-52495",
-      "orgn_ntby_tr_pbmn": "23400",
-      "prsn_ntby_tr_pbmn": "24711"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "-17400",
+      "orgn_ntby_tr_pbmn": "11682",
+      "prsn_ntby_tr_pbmn": "5432"
     },
     "000150": {
       "name": "두산",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "5987",
-      "orgn_ntby_tr_pbmn": "-11187",
-      "prsn_ntby_tr_pbmn": "5478"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "2346",
+      "orgn_ntby_tr_pbmn": "-9702",
+      "prsn_ntby_tr_pbmn": "7230"
     },
     "034020": {
       "name": "두산에너빌리티",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "-13655",
-      "orgn_ntby_tr_pbmn": "-8285",
-      "prsn_ntby_tr_pbmn": "21978"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "-1061",
+      "orgn_ntby_tr_pbmn": "7228",
+      "prsn_ntby_tr_pbmn": "-6444"
     },
     "010060": {
       "name": "OCI홀딩스",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "6192",
-      "orgn_ntby_tr_pbmn": "-5932",
-      "prsn_ntby_tr_pbmn": "-335"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "2601",
+      "orgn_ntby_tr_pbmn": "-2604",
+      "prsn_ntby_tr_pbmn": "107"
     },
     "023160": {
       "name": "태광",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "108",
-      "orgn_ntby_tr_pbmn": "-290",
-      "prsn_ntby_tr_pbmn": "182"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "-601",
+      "orgn_ntby_tr_pbmn": "818",
+      "prsn_ntby_tr_pbmn": "-228"
     },
     "014620": {
       "name": "성광벤드",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "-91",
-      "orgn_ntby_tr_pbmn": "167",
-      "prsn_ntby_tr_pbmn": "-77"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "-850",
+      "orgn_ntby_tr_pbmn": "1309",
+      "prsn_ntby_tr_pbmn": "-471"
     },
     "003490": {
       "name": "대한항공",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "-9678",
-      "orgn_ntby_tr_pbmn": "325",
-      "prsn_ntby_tr_pbmn": "9223"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "-3632",
+      "orgn_ntby_tr_pbmn": "-1923",
+      "prsn_ntby_tr_pbmn": "5508"
     },
     "214450": {
       "name": "파마리서치",
-      "date": "20261208",
-      "frgn_ntby_tr_pbmn": "4445",
-      "orgn_ntby_tr_pbmn": "-5686",
-      "prsn_ntby_tr_pbmn": "1238"
+      "date": "20261209",
+      "frgn_ntby_tr_pbmn": "2024",
+      "orgn_ntby_tr_pbmn": "-2354",
+      "prsn_ntby_tr_pbmn": "366"
     }
   }
 }
